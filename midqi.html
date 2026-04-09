@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Frames Example</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+        .frame-row {
+            display: flex;
+            height: 50%;
+        }
+        .frame-col {
+            flex: 1;
+            height: 100%;
+        }
+        .frame1 {
+            background-color: red;
+        }
+        .frame2 {
+            background-color: blue;
+        }
+        .frame3 {
+            background-color: green;
+            height: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="frame-row">
+        <div class="frame-col frame1"></div>
+        <div class="frame-col frame2"></div>
+    </div>
+    <div class="frame3"></div>
+</body>
+</html>
